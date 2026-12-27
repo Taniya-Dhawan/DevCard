@@ -97,4 +97,7 @@ Use a modern browser with JavaScript enabled and an internet connection to acces
 ## Author
 
 **Taniya Dhawan**
-**Project: DevCard — GitHub Developer Dashboard** 
+
+GitHub: [Taniya-Dhawan](https://github.com/Taniya-Dhawan)
+
+Project: [DevCard — GitHub Developer Dashboard](https://github.com/Taniya-Dhawan/DevCard)
