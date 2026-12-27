@@ -2,6 +2,24 @@
 
 DevCard is a responsive web application that lets users explore a public GitHub profile through a simple username search. It displays profile information, public repositories, programming-language distribution, and repository statistics in one dashboard.
 
+## Live Demo
+
+[View DevCard](https://devcard-dashboard.netlify.app/)
+
+## Preview
+
+### Dashboard
+![DevCard Dashboard](screenshots/dashboard.png)
+
+### Profile Details
+![DevCard Profile Details](screenshots/profile-details.png)
+
+### Dashboard Bottom
+![DevCard Dashboard Bottom](screenshots/dashboard-bottom.png)
+
+### Dark Mode
+![DevCard Dark Mode](screenshots/dark-view.png)
+
 ## Features
 
 - **GitHub profile search:** Search for a public GitHub username.
@@ -26,11 +44,16 @@ DevCard is a responsive web application that lets users explore a public GitHub 
 ## Project Structure
 
 ```text
-DevCard/
-├── index.html
-├── style.css
-├── script.js
-└── README.md
+DevCard-final/
+    ├── README.md
+    ├── index.html
+    ├── style.css
+    ├── script.js
+    └── screenshots/
+        ├── dashboard.png
+        ├── profile-details.png
+        ├── dashboard-bottom.png
+        └── dark-view.png
 ```
 
 ## Getting Started
@@ -73,4 +96,5 @@ Use a modern browser with JavaScript enabled and an internet connection to acces
 
 ## Author
 
-**DevCard** — a GitHub developer dashboard project.
+**Taniya Dhawan**
+**Project: DevCard — GitHub Developer Dashboard** 
